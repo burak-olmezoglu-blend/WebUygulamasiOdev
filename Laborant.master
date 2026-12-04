@@ -1,0 +1,30 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/Giris.Master" AutoEventWireup="true" CodeBehind="Laborant.master.cs" Inherits="WebUygulamasıOdev.Laborant" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }
+    </style>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+
+    <table>
+        <tr>
+            <td>
+                <asp:Label ID="KarsilamaLabel" runat="server" Font-Bold="True" Font-Italic="True" Font-Size="Large" ForeColor="#1F7A70"></asp:Label>
+                <hr />
+                <br />
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <asp:HyperLink ID="TahlilGirHyperLink" runat="server" NavigateUrl="~/TahlilGir.aspx">Tahlil Gir</asp:HyperLink>
+            </td>
+        </tr>
+    </table>
+
+    <asp:ContentPlaceHolder ID="LaborantContentPlaceHolder" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+

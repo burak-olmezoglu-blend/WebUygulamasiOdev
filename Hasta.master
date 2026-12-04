@@ -1,0 +1,34 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/Giris.Master" AutoEventWireup="true" CodeBehind="Hasta.master.cs" Inherits="WebUygulamasıOdev.Hasta" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }
+    </style>
+</asp:Content>
+
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+
+    <table>
+        <tr class="auto-style1">
+            <td>
+                <asp:Label ID="KarsilamaLabel" runat="server" Font-Bold="True" Font-Italic="True" Font-Size="Large" ForeColor="#1F7A70"></asp:Label>
+                <hr />
+                <br />
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <asp:HyperLink ID="TaniGoruntuleHyperLink" runat="server" NavigateUrl="~/TaniGoruntule.aspx">Tanılarımı Görüntüle</asp:HyperLink>
+                &nbsp;
+                <asp:HyperLink ID="TahlilGoruntuleHyperLink" runat="server" NavigateUrl="~/TahlilGoruntule.aspx">Tahlillerimi Görüntüle</asp:HyperLink>
+                &nbsp;
+                <asp:HyperLink ID="ReceteGoruntuleHyperLink" runat="server" NavigateUrl="~/ReceteGoruntule.aspx">Reçetelerimi Görüntüle</asp:HyperLink>
+            </td>
+        </tr>
+    </table>
+
+    <asp:ContentPlaceHolder ID="HastaPlaceHolder" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>

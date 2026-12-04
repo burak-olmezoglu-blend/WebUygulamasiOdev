@@ -1,0 +1,33 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/Giris.Master" AutoEventWireup="true" CodeBehind="Eczaci.master.cs" Inherits="WebUygulamasıOdev.Eczaci" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }
+    </style>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+
+    <table class="auto-style1">
+        <tr>
+            <td>
+                <asp:Label ID="KarsilamaLabel" runat="server" Font-Bold="True" Font-Italic="True" Font-Size="Large" ForeColor="#1F7A70"></asp:Label>
+                <hr />
+                <br />
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <asp:HyperLink ID="IlacEkleHyperLink" runat="server" NavigateUrl="~/IlacEkle.aspx">İlaç Ekle</asp:HyperLink>
+                &nbsp;
+                <asp:HyperLink ID="ReceteOkuHyperLink" runat="server" NavigateUrl="~/ReceteOku.aspx">Reçete Oku</asp:HyperLink>
+            </td>
+        </tr>
+    </table>
+
+    <asp:ContentPlaceHolder ID="EczaciContentPlaceHolder" runat="server">
+    </asp:ContentPlaceHolder>
+</asp:Content>
+
+

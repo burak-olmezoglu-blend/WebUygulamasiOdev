@@ -1,0 +1,94 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Giris.master.cs" Inherits="WebUygulamasıOdev.Giris" %>
+
+<!DOCTYPE html>
+
+<html>
+<head runat="server">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title></title>
+    <asp:ContentPlaceHolder ID="head" runat="server">
+    </asp:ContentPlaceHolder>
+    <style type="text/css">
+        a:link {
+            color: #1F7A70;
+        }
+
+        a:visited {
+            color: #6B8E87;
+        }
+
+        a:hover {
+            color: #2A9D8F;
+        }
+
+        input[type=checkbox] {
+            accent-color: #2A9D8F;
+        }
+
+        input:disabled {
+            background-color: #D5EEEA;
+            color: #264653;
+        }
+
+        input[readonly] {
+            background-color: #EAF5F4;
+            color: #264653;
+        }
+
+        input[type=submit]:disabled,
+        input[type=button]:disabled {
+            background-color: #D5EEEA !important;
+            color: #6B8E87 !important;
+            border: 1px solid #D5EEEA;
+            box-shadow: none;
+            cursor: not-allowed;
+            pointer-events: none;
+        }
+
+        a.aspNetDisabled {
+            color: #6B8E87;
+            text-decoration: none;
+            cursor: not-allowed;
+        }
+    </style>
+</head>
+<body style="background-color: #EAF5F4">
+    <form id="form1" runat="server">
+
+        <table width="100%">
+            <tr>
+                <td valign="top">
+                    <asp:Image ID="HBTKSImage" runat="server" AlternateText="Hasta Bilgi ve Tıbbi Kayıt Sistemi Logosu" Height="75px" ImageUrl="~/Logo_of_Ministry_of_Health_Turke.png" Width="75px" ImageAlign="Middle" />
+                </td>
+                <td width="100%" valign="middle">
+                    <h1>
+                        <asp:Label ID="HeaderLabel" runat="server" Font-Bold="True" Font-Size="XX-Large" Text="Hasta Bilgi ve Tıbbi Kayıt Sistemi" ForeColor="#2A9D8F"></asp:Label>
+                    </h1>
+                </td>
+                <td align="right" valign="top" nowrap="nowrap">
+                    <asp:HyperLink ID="RolHyperLink" runat="server" NavigateUrl="~/Yonlendirme.aspx">Ana Sayfa</asp:HyperLink>
+                    &nbsp;&nbsp;
+                    &nbsp;&nbsp;
+                    <asp:HyperLink ID="HesapHyperLink" runat="server" NavigateUrl="~/Hesap.aspx">[HesapHyperLink]</asp:HyperLink>
+                    &nbsp;&nbsp;
+                    &nbsp;&nbsp;
+                    <asp:HyperLink ID="KayitOlHyperLink" runat="server" NavigateUrl="~/KayitOl.aspx">Kayıt Ol</asp:HyperLink>
+                    &nbsp;&nbsp;
+                    &nbsp;&nbsp;
+                    <asp:HyperLink ID="GirisYapHyperLink" runat="server" NavigateUrl="~/GirisYap.aspx">Giriş Yap</asp:HyperLink>
+                    &nbsp;&nbsp;
+                    &nbsp;&nbsp;
+                    <asp:HyperLink ID="CikisYapHyperLink" runat="server" NavigateUrl="~/CikisYap.aspx">Çıkış Yap</asp:HyperLink>
+                </td>
+            </tr>
+        </table>
+
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server">
+        </asp:ContentPlaceHolder>
+
+        <div align="center" valign="bottom">
+            <asp:Label ID="FooterLabel" runat="server" Font-Size="Small" Text="Web Tabanlı Uygulama Geliştirme Dersi Projesi. © 2026 Tüm hakları saklıdır." ForeColor="#1F7A70"></asp:Label>
+        </div>
+    </form>
+</body>
+</html>

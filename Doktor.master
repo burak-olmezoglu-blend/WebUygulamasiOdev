@@ -1,0 +1,41 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/Giris.Master" AutoEventWireup="true" CodeBehind="Doktor.master.cs" Inherits="WebUygulamasıOdev.Doktor" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+    <style type="text/css">
+        .auto-style1 {
+            width: 100%;
+        }
+    </style>
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+
+
+    <table class="auto-style1">
+        <tr>
+            <td align="left" colspan="3">
+                <asp:Label ID="KarsilamaLabel" runat="server" Font-Bold="True" Font-Size="Large" Font-Italic="True" Font-Overline="False" Font-Underline="False" ForeColor="#1F7A70"></asp:Label>
+                <hr />
+                <br />
+            </td>
+            <td>&nbsp;</td>
+            <td>&nbsp;</td>
+        </tr>
+        <tr>
+            <td align="left">
+                <asp:HyperLink ID="HastalıkEkleHyperLink" runat="server" NavigateUrl="~/HastalikEkle.aspx">Hastalık Ekle</asp:HyperLink>
+                &nbsp;
+                &nbsp;
+                    <asp:HyperLink ID="HastaSonuclariniGoruntuleHyperLink" runat="server" NavigateUrl="~/HastaSonuclariniGoster.aspx">Hasta Sonuçlarını Görüntüle</asp:HyperLink>
+                &nbsp;
+                &nbsp;
+                    <asp:HyperLink ID="ReceteYazHyperLink" runat="server" NavigateUrl="~/ReceteYaz.aspx">Reçete Yaz</asp:HyperLink>
+            </td>
+            <td></td>
+            <td></td>
+        </tr>
+    </table>
+
+    <asp:ContentPlaceHolder ID="DoktorContentPlaceHolder" runat="server">
+    </asp:ContentPlaceHolder>
+
+</asp:Content>
